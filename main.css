@@ -1,0 +1,435 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1b1e23;
+  background: #f1f3f4;
+}
+
+header {
+  background: #262a31;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 0;
+  border-bottom: 8px solid #ffc400;
+}
+
+header h1 {
+  font-size: clamp(24px, 5vw, 40px);
+  margin-bottom: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+nav a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 6px 6px 0 0;
+}
+
+nav a:hover {
+  background: #ffc400;
+  color: #1b1e23;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+main h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+  padding-left: 12px;
+  border-left: 6px solid #ffc400;
+}
+
+main p {
+  margin-bottom: 14px;
+}
+
+article#intro,
+section,
+aside {
+  background: #fff;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  border: 1px solid #d9dde1;
+}
+
+#courses article {
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+#courses article:last-child {
+  border-bottom: none;
+}
+
+figure {
+  margin-top: 16px;
+}
+
+figure img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+figcaption {
+  font-size: 14px;
+  text-align: center;
+  padding: 10px;
+  color: #555;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f1f3f4;
+  border: 1px solid #d9dde1;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-grid figcaption {
+  padding: 10px;
+  font-size: 14px;
+}
+
+aside ul {
+  padding-left: 25px;
+}
+
+aside a {
+  color: #235a9f;
+}
+
+footer {
+  background: #262a31;
+  color: #fff;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+footer a {
+  color: #ffc400;
+}
+
+#oyna {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+  cursor: zoom-out;
+}
+
+#oyna.ochiq {
+  display: flex;
+}
+
+#oyna img {
+  max-width: 100%;
+  max-height: 90vh;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding-top: 25px;
+  }
+
+  nav a {
+    padding: 10px;
+  }
+
+  main {
+    padding: 20px 12px;
+  }
+
+  article#intro,
+  section,
+  aside {
+    padding: 16px;
+  }
+
+  main h2 {
+    font-size: 23px;
+  }
+}
+
+#register form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+#register label {
+  font-weight: bold;
+}
+
+#register input,
+#register select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#register button {
+  background: #ffc400;
+  color: #1b1e23;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#register button:hover {
+  background: #e5b000;
+}
+
+#message {
+  color: green;
+  text-align: center;
+  font-weight: bold;
+}
+
+.instructor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.instructor-card {
+  background: #f1f3f4;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.instructor-card:hover {
+  transform: translateY(-5px);
+}
+
+.instructor-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.instructor-card h3 {
+  margin-top: 12px;
+  color: #262a31;
+}
+
+.instructor-card p {
+  margin: 5px 0;
+}
+
+.instructor-card {
+  background: #f1f3f4;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.instructor-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.instructor-card h3 {
+  margin-top: 15px;
+  color: #262a31;
+}
+
+.instructor-card p {
+  color: #555;
+  margin: 5px 0;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.price-card {
+  background: #f1f3f4;
+  border: 1px solid #d9dde1;
+  border-radius: 10px;
+  padding: 25px 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.price-card:hover {
+  transform: translateY(-6px);
+  border-color: #ffc400;
+}
+
+.price-card h3 {
+  font-size: 24px;
+  color: #262a31;
+  margin-bottom: 12px;
+}
+
+.price-card h2 {
+  font-size: 19px;
+  border: none;
+  padding: 0;
+  margin: 15px 0;
+  color: #262a31;
+}
+
+.price-card p {
+  color: #555;
+}
+
+.price-card a {
+  display: inline-block;
+  background: #ffc400;
+  color: #262a31;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.price-card a:hover {
+  background: #e5b000;
+}
+
+#online-test {
+  background: #fff;
+}
+
+#quiz {
+  max-width: 650px;
+  margin: 20px auto 0;
+  padding: 20px;
+  background: #f1f3f4;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#question-number {
+  color: #777;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+#question {
+  color: #262a31;
+  margin-bottom: 20px;
+}
+
+#answers {
+  display: grid;
+  gap: 12px;
+}
+
+.answer-btn {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background: white;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  color: #262a31;
+}
+
+.answer-btn:hover:not(:disabled) {
+  background: #fff0b3;
+  border-color: #ffc400;
+}
+
+.answer-btn.selected {
+  background: #ffc400;
+  border-color: #d6a000;
+  color: #262a31;
+}
+
+.answer-btn:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+#next-btn {
+  margin-top: 20px;
+  padding: 12px 22px;
+  background: #262a31;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#result {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
